@@ -8,7 +8,9 @@
 .focus-mode .view-actions,
 .focus-mode .view-header-icon,
 .focus-mode .inline-title,
-.focus-mode .workspace-ribbon:not(.mod-left),
+/* Obsidian 1.14+ renamed the left ribbon from `mod-left` to `mod-primary`.
+   Exclude both so the plugin's toggle icon stays visible on old and new versions. */
+.focus-mode .workspace-ribbon:not(.mod-left):not(.mod-primary),
 .focus-mode .workspace-split.maximised .workspace-leaf:not(.mod-active),
 .focus-mode
     .workspace-split.maximised
